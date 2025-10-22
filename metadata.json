@@ -1,0 +1,5 @@
+{
+  "name": "SCM Game Bot",
+  "description": "An AI-powered text bot that teaches Supply Chain Management (SCM) in an easy and interactive way. It covers five critical stages: Planning, Sourcing, Manufacturing, Delivery/Logistics, and Returns, using examples and game-like challenges. The application includes basic user authentication and chat history saving.",
+  "requestFramePermissions": []
+}
